@@ -1,0 +1,21 @@
+question,expected,predicted,correct
+What consequences can an individual face if found guilty of academic misconduct involving copied work?,Plagiarism-Policy.pdf,Plagiarism-Policy.pdf,True
+How does HEC define the unauthorized use or presentation of another person's intellectual work?,Plagiarism-Policy.pdf,Plagiarism-Policy.pdf,True
+"What accommodations and assistance are institutions expected to offer learners with physical, sensory, or cognitive impairments?",HEC - POLICY FOR STUDENTS WITH DISABILITIES AT HEIs IN PAKISTAN.pdf,HEC - POLICY FOR STUDENTS WITH DISABILITIES AT HEIs IN PAKISTAN.pdf,True
+Which stakeholders are tasked with ensuring accessibility measures and disability-related services are put into practice?,HEC - POLICY FOR STUDENTS WITH DISABILITIES AT HEIs IN PAKISTAN.pdf,Policy on drugs and tobacco control at HEIs.pdf,False
+What action may be taken when plagiarism is detected?,Plagiarism-Policy.pdf,Plagiarism-Policy.pdf,True
+What responsibilities do universities have under the disability,HEC - POLICY FOR STUDENTS WITH DISABILITIES AT HEIs IN PAKISTAN.pdf,Plagiarism-Policy.pdf,False
+What are the objectives of the campus security policy?,Campus-Security-surveillance-policy.pdf,Campus-Security-surveillance-policy.pdf,True
+What responsibilities do universities have for campus security?,Campus-Security-surveillance-policy.pdf,Plagiarism-Policy.pdf,False
+What measures should institutions take to ensure campus safety?,Campus-Security-surveillance-policy.pdf,HARASSMENT-POLICY.pdf,False
+What is considered harassment under the policy?,HARASSMENT-POLICY.pdf,Plagiarism-Policy.pdf,False
+What procedure should be followed to report harassment?,HARASSMENT-POLICY.pdf,Graduate-Education-Policy.pdf,False
+What responsibilities do institutions have to prevent harassment?,HARASSMENT-POLICY.pdf,Plagiarism-Policy.pdf,False
+What are the objectives of the policy on drugs and tobacco control at HEIs?,Policy on drugs and tobacco control at HEIs.pdf,Policy on drugs and tobacco control at HEIs.pdf,True
+What measures should universities take to prevent drug and tobacco use on campus?,Policy on drugs and tobacco control at HEIs.pdf,Policy on drugs and tobacco control at HEIs.pdf,True
+What actions can be taken against violations of the drugs and tobacco control?,Policy on drugs and tobacco control at HEIs.pdf,Policy on drugs and tobacco control at HEIs.pdf,True
+What are the conditions under which a student may receive a refund?,Refund-Policy.pdf,Plagiarism-Policy.pdf,False
+What is the procedure for request a refund?,Refund-Policy.pdf,Plagiarism-Policy.pdf,False
+Are there any circumstances in which refunds are not allowed under the policy?,Refund-Policy.pdf,ODL-Policy-Circulated.pdf,False
+What are the admission requirements under the graduate education policy?,Graduate-Education-Policy.pdf,Graduate-Education-Policy.pdf,True
+What academics standards must students meet under the graduate education policy?,Graduate-Education-Policy.pdf,Graduate-Education-Policy.pdf,True

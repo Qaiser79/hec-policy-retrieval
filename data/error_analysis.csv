@@ -1,0 +1,7 @@
+question,expected_document,predicted_document,Method,correct,Notes,
+What procedures or disciplinary responses can follow the discovery of copied or improperly attributed material?,Plagiarism-Policy.pdf,Graduate-Education-Policy.pdf,Vector,FALSE,Similar words found in the document,
+What key outcomes is the institutional safety and protection framework designed to achieve?,Campus-Security-surveillance-policy.pdf,Graduate-Education-Policy.pdf,Vector,FALSE,Failed to found the semantic meaning/context,
+What duties are assigned to higher education institutions in maintaining a secure learning environment?,Campus-Security-surveillance-policy.pdf,ODL-Policy-Circulated.pdf,Vector,FALSE,Similar words found in the document and failed to keep the semantic meaning,
+Under what circumstances is a learner eligible to recover fees already paid to the institution?,Refund-Policy.pdf,DDJDP.pdf,Vector,FALSE,Contains similar Refund-Policy,
+What eligibility criteria must applicants satisfy before being considered for enrollment in a graduate-level program?,Graduate-Education-Policy.pdf,UGE-Policy.pdf,Vector,FALSE,Confused due to similar words found in the document and failed to capture the semantic meaning,
+What performance benchmarks or scholastic requirements are students expected to maintain during their graduate studies?,Graduate-Education-Policy.pdf,DDJDP.pdf,Vector,FALSE,Contains similar performance benchmark,
